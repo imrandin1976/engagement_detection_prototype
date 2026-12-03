@@ -128,4 +128,4 @@ If you use this work, please cite:
 
 > Imranuddin, M. Sajjad, N. Fayyaz, A. S. Imran. *Comparison of Lightweight Deep Learning Models for On-Device
 > Learner Disengagement Detection in Massive Open Online Courses*. Manuscript under review, 2026.
-> [Replace with the final reference or DOI after acceptance.]
+> [Will place reference or DOI after acceptance.]
