@@ -1,0 +1,5 @@
+# Versions are not pinned; the paper's timings used onnxruntime 1.23.2.
+numpy
+opencv-python
+onnxruntime
+pillow
